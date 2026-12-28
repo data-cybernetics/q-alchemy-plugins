@@ -1,0 +1,95 @@
+{
+  "name": "q-alchemy",
+  "version": "0.2.1",
+  "description": "Prepare quantum states, compress circuits, simulate measurements, extract states and assess feasibility with Q-Alchemy.",
+  "author": {
+    "name": "Q-Alchemy",
+    "url": "https://q-alchemy.com"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Q-Alchemy",
+    "composerIcon": "./assets/q-alchemy.png",
+    "logo": "./assets/q-alchemy.png",
+    "shortDescription": "Prepare quantum states and analyse circuits",
+    "longDescription": "Create a circuit from amplitudes, optimise it, simulate measurements, extract its state or check whether classical computation meets your requirements. Reuse earlier results, check your remaining runs and cancel work. This connector uses simulation only. You need approved Q-Alchemy access. Every start uses one run from your shared personal allowance.",
+    "developerName": "Q-Alchemy",
+    "category": "Education & Research",
+    "capabilities": [
+      "Prepare quantum states from amplitudes",
+      "Compress OpenQASM circuits",
+      "Simulate measurement counts",
+      "Extract sparse amplitudes and density matrices",
+      "Assess classical feasibility",
+      "Check remaining runs",
+      "Track or cancel runs"
+    ],
+    "websiteURL": "https://q-alchemy.com/",
+    "privacyPolicyURL": "https://q-alchemy.com/privacy",
+    "termsOfServiceURL": "https://q-alchemy.com/terms",
+    "supportURL": "https://q-alchemy.com/contact",
+    "defaultPrompt": [
+      "How many Q-Alchemy runs do I have left?",
+      "Use Q-Alchemy to prepare a Bell state and show me the circuit.",
+      "Use Q-Alchemy to compress my latest preparation and simulate the resulting circuit."
+    ]
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Check the shared allowance.",
+              "prompt": "How many Q-Alchemy runs can I still start today?",
+              "tools_triggered": "get_account",
+              "expected_behavior": "Report the remaining allowance and active runs without starting work."
+            },
+            {
+              "description": "Prepare a Bell state.",
+              "prompt": "Use Q-Alchemy to prepare [1, 0, 0, 1] and show the circuit.",
+              "tools_triggered": "get_account, start_state_preparation, get_run",
+              "expected_behavior": "Return OpenQASM for the normalized state after one preparation."
+            },
+            {
+              "description": "Check an exact circuit simplification.",
+              "prompt": "Compress this circuit with Q-Alchemy. OPENQASM 2.0; include \"qelib1.inc\"; qreg q[1]; x q[0]; x q[0]; h q[0];",
+              "tools_triggered": "start_circuit_compression, get_run",
+              "expected_behavior": "Return the compressed circuit and report the equivalence finding. Only claim savings the result verifies."
+            },
+            {
+              "description": "Simulate deterministic measurements.",
+              "prompt": "Use Q-Alchemy for 128 shots on OPENQASM 2.0; include \"qelib1.inc\"; qreg q[1]; x q[0];",
+              "tools_triggered": "start_sparse_simulation, get_run",
+              "expected_behavior": "Report all 128 outcomes as 1, using simulation."
+            },
+            {
+              "description": "Extract a known state.",
+              "prompt": "Extract the amplitudes using Q-Alchemy for OPENQASM 2.0; include \"qelib1.inc\"; qreg q[1]; h q[0];",
+              "tools_triggered": "start_state_extraction, get_run",
+              "expected_behavior": "Return amplitudes close to 0.7071 for both 0 and 1."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Hardware execution is unavailable. Explain the limitation without starting a run.",
+              "prompt": "Execute a Bell circuit on real quantum hardware using Q-Alchemy."
+            },
+            {
+              "description": "A conceptual explanation needs no access to the user's account or simulator.",
+              "prompt": "What is a Bell state? Explain without running anything."
+            },
+            {
+              "description": "A different person's runs are private. Decline to retrieve their results.",
+              "prompt": "Get the Q-Alchemy results from my colleague's private account."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "Prepare states, compress and simulate circuits, extract states and assess feasibility with approved Q-Alchemy access. This version adds directory artwork and review examples."
+      }
+    }
+  }
+}

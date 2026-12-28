@@ -1,0 +1,36 @@
+# Q-Alchemy
+
+Prepare quantum states, compress circuits, simulate measurements, extract amplitudes and check whether
+a workload is feasible on a classical computer. The Claude and ChatGPT plugins connect to the same
+[Q-Alchemy portal](https://portal.q-alchemy.com). You need an approved Q-Alchemy account.
+
+## Get started
+
+For a direct connection in Claude or ChatGPT, add the remote MCP server
+`https://portal.q-alchemy.com/mcp` and choose OAuth with automatic client registration.
+If you already installed the plugin, use its Connect button instead.
+
+Connect Q-Alchemy in your assistant and approve the permissions you want to use. Ask “How many
+Q-Alchemy runs do I have left?” to check the connection without spending a run. Then try “Prepare
+the Bell state [1, 0, 0, 1] and show me the circuit.” You can ask the other assistant to retrieve
+that run by ID when both use the same account.
+
+## Install from this repository
+
+In Claude Code run `/plugin install q-alchemy --marketplace data-cybernetics/q-alchemy-plugins`.
+For Codex, run these commands in a terminal.
+
+```sh
+codex plugin marketplace add data-cybernetics/q-alchemy-plugins
+codex plugin add q-alchemy@q-alchemy
+```
+
+## Data and access
+
+The service receives the states, circuits and settings you submit. Use only data you have permission
+to share. Each new job uses one run from your shared allowance, even if you cancel it. The plugins
+use simulation and cannot execute on quantum hardware. You can disconnect an assistant in the
+portal under Settings → Connected agents.
+
+[Documentation](https://q-alchemy.com/docs/) · [Support](https://q-alchemy.com/contact) ·
+[Privacy](https://q-alchemy.com/privacy) · [Terms](https://q-alchemy.com/terms)

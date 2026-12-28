@@ -1,0 +1,12 @@
+{
+  "name": "q-alchemy",
+  "displayName": "Q-Alchemy",
+  "version": "0.2.1",
+  "license": "LicenseRef-Proprietary",
+  "privacyPolicyUrl": "https://q-alchemy.com/privacy",
+  "description": "Prepare quantum states, compress circuits, simulate measurements, extract states and assess feasibility with Q-Alchemy.",
+  "author": {
+    "name": "Q-Alchemy",
+    "url": "https://q-alchemy.com"
+  }
+}

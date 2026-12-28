@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "q-alchemy": {
+      "url": "https://portal.q-alchemy.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://portal.q-alchemy.com/api/auth/oauth2/authorize",
+            "tokenUrl": "https://portal.q-alchemy.com/api/auth/oauth2/token",
+            "registrationUrl": "https://portal.q-alchemy.com/api/auth/oauth2/register",
+            "client": { "mode": "dcr" },
+            "resource": "https://portal.q-alchemy.com/mcp",
+            "baseScopes": ["state-preparation", "circuit-analysis"]
+          }
+        }
+      }
+    }
+  }
+}

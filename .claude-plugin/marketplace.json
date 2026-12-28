@@ -1,0 +1,15 @@
+{
+  "name": "q-alchemy",
+  "owner": {
+    "name": "Q-Alchemy"
+  },
+  "metadata": {
+    "description": "Quantum state preparation and circuit analysis with Q-Alchemy."
+  },
+  "plugins": [
+    {
+      "name": "q-alchemy",
+      "source": "./plugins/claude"
+    }
+  ]
+}
