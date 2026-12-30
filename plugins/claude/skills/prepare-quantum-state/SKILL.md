@@ -3,9 +3,9 @@ name: prepare-quantum-state
 description: Use Q-Alchemy to prepare quantum states, compress OpenQASM circuits, simulate measurements, extract amplitudes or density matrices, assess feasibility and manage runs across assistants.
 ---
 
-Use the connected Q-Alchemy tools. If disconnected, ask the person to connect in the app with their invited account. Keep sign-in details and signed upload links out of chat.
+Use the connected Q-Alchemy tools. If disconnected, ask the person to connect in the app with their verified Q-Alchemy account. Keep sign-in details and signed upload links out of chat.
 
-For an allowance question, call `get_account`. For an existing run, use `get_run` with its `run_id` or find it with `list_runs`. A connection limited to state preparation uses `get_state_preparation`, `list_state_preparations` and `cancel_state_preparation`. If analysis tools are missing, reconnect and approve circuit analysis. Runs and limits belong to the person across assistants. A request to explain a state or check a result needs no new run.
+For an allowance question, call `get_account`. Report the current limit, remaining runs and any pending review. If an increase is available, share the Connected agents link from `access.portal_url`. The person chooses whether to request it. For an existing run, use `get_run` with its `run_id` or find it with `list_runs`. A connection limited to state preparation uses `get_state_preparation`, `list_state_preparations` and `cancel_state_preparation`. If analysis tools are missing, reconnect and approve circuit analysis. Runs and limits belong to the person across assistants. A request to explain a state or check a result needs no new run.
 
 When the person asks for state preparation, check `get_account` for current limits. Each start uses one run. Preserve relative phases. Q-Alchemy normalizes the state. Give `start_state_preparation` exactly one of these inputs.
 

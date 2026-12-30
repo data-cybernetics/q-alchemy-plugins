@@ -2,9 +2,19 @@
 
 Prepare quantum states, compress circuits, simulate measurements, extract amplitudes and check whether
 a workload is feasible on a classical computer. The Claude and ChatGPT plugins connect to the same
-[Q-Alchemy portal](https://portal.q-alchemy.com). You need an approved Q-Alchemy account.
+[Q-Alchemy portal](https://portal.q-alchemy.com).
 
 ## Get started
+
+For professional or institutional use, sign up in the portal with email, Google or GitHub.
+Once your email is verified, you can start two runs in any 24 hours, one at a time.
+You can connect without an invitation.
+
+In [Connected agents](https://portal.q-alchemy.com/settings/agents), choose **Request 10 runs a day**
+to use the higher allowance immediately during review. Recent runs still count. If the request is
+declined, you keep your results and return to your usual allowance. You can earn two extra daily
+runs once by completing the short questionnaire or confirming a newsletter subscription where
+available. Your assistants share the same balance.
 
 For a direct connection in Claude or ChatGPT, add the remote MCP server
 `https://portal.q-alchemy.com/mcp` and choose OAuth with automatic client registration.

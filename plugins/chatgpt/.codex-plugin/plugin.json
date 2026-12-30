@@ -1,6 +1,6 @@
 {
   "name": "q-alchemy",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Prepare quantum states, compress circuits, simulate measurements, extract states and assess feasibility with Q-Alchemy.",
   "author": {
     "name": "Q-Alchemy",
@@ -13,7 +13,7 @@
     "composerIcon": "./assets/q-alchemy.png",
     "logo": "./assets/q-alchemy.png",
     "shortDescription": "Prepare quantum states and analyse circuits",
-    "longDescription": "Create a circuit from amplitudes, optimise it, simulate measurements, extract its state or check whether classical computation meets your requirements. Reuse earlier results, check your remaining runs and cancel work. This connector uses simulation only. You need approved Q-Alchemy access. Every start uses one run from your shared personal allowance.",
+    "longDescription": "Create a circuit from amplitudes, optimise it, simulate measurements, extract its state or check whether classical computation meets your requirements. Reuse earlier results, check your remaining runs and cancel work. This connector uses simulation only. Verified professional and institutional users can start without an invitation. Every start uses one run from your shared personal allowance.",
     "developerName": "Q-Alchemy",
     "category": "Education & Research",
     "capabilities": [
@@ -88,7 +88,7 @@
         }
       },
       "publication": {
-        "release_notes": "Prepare states, compress and simulate circuits, extract states and assess feasibility with approved Q-Alchemy access. This version adds directory artwork and review examples."
+        "release_notes": "New verified professional and institutional users can start with two runs per 24 hours. Request 10 in Connected agents and use them immediately during review."
       }
     }
   }
