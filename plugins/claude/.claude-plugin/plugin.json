@@ -1,10 +1,10 @@
 {
   "name": "q-alchemy",
   "displayName": "Q-Alchemy",
-  "version": "0.2.2",
+  "version": "0.4.0",
   "license": "LicenseRef-Proprietary",
   "privacyPolicyUrl": "https://q-alchemy.com/privacy",
-  "description": "Prepare quantum states, compress circuits, simulate measurements, extract states and assess feasibility with Q-Alchemy.",
+  "description": "Prepare quantum states, simulate circuits, assess feasibility, compare IBM processors and propose experiment sets for approval.",
   "author": {
     "name": "Q-Alchemy",
     "url": "https://q-alchemy.com"

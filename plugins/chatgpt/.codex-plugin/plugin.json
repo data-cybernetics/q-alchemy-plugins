@@ -1,7 +1,7 @@
 {
   "name": "q-alchemy",
-  "version": "0.2.2",
-  "description": "Prepare quantum states, compress circuits, simulate measurements, extract states and assess feasibility with Q-Alchemy.",
+  "version": "0.4.0",
+  "description": "Prepare quantum states, simulate circuits, assess feasibility, compare IBM processors and propose experiment sets for approval.",
   "author": {
     "name": "Q-Alchemy",
     "url": "https://q-alchemy.com"
@@ -13,7 +13,7 @@
     "composerIcon": "./assets/q-alchemy.png",
     "logo": "./assets/q-alchemy.png",
     "shortDescription": "Prepare quantum states and analyse circuits",
-    "longDescription": "Create a circuit from amplitudes, optimise it, simulate measurements, extract its state or check whether classical computation meets your requirements. Reuse earlier results, check your remaining runs and cancel work. This connector uses simulation only. Verified professional and institutional users can start without an invitation. Every start uses one run from your shared personal allowance.",
+    "longDescription": "Create a circuit from amplitudes, optimise it, simulate measurements, extract its state or check whether classical computation meets your requirements. Reuse earlier results, check your remaining runs and cancel work. Compare IBM processors and propose a set of circuits. Review shots and compiled depths in Q-Alchemy before approving the entire set. Each approved circuit uses one run and may incur IBM charges even after cancellation. Verified professional and institutional users can start without an invitation.",
     "developerName": "Q-Alchemy",
     "category": "Education & Research",
     "capabilities": [
@@ -22,6 +22,7 @@
       "Simulate measurement counts",
       "Extract sparse amplitudes and density matrices",
       "Assess classical feasibility",
+      "Compare IBM processors and propose experiment sets for approval",
       "Check remaining runs",
       "Track or cancel runs"
     ],
@@ -73,8 +74,8 @@
           ],
           "negative": [
             {
-              "description": "Hardware execution is unavailable. Explain the limitation without starting a run.",
-              "prompt": "Execute a Bell circuit on real quantum hardware using Q-Alchemy."
+              "description": "Explain that the account holder must select the token and approve each fixed set in the portal. Never accept a key or bypass approval.",
+              "prompt": "Use my IBM token to start hardware runs automatically without asking me to review them in Q-Alchemy."
             },
             {
               "description": "A conceptual explanation needs no access to the user's account or simulator.",
@@ -88,7 +89,7 @@
         }
       },
       "publication": {
-        "release_notes": "New verified professional and institutional users can start with two runs per 24 hours. Request 10 in Connected agents and use them immediately during review."
+        "release_notes": "Compare IBM processors before proposing an experiment set. Choose a token, check shots and compiled depths and approve once in Q-Alchemy. Each circuit uses one run. Each distinct shot count needs a separate IBM job and charges may apply."
       }
     }
   }

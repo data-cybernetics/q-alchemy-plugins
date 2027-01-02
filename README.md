@@ -38,9 +38,21 @@ codex plugin add q-alchemy@q-alchemy
 ## Data and access
 
 The service receives the states, circuits and settings you submit. Use only data you have permission
-to share. Each new job uses one run from your shared allowance, even if you cancel it. The plugins
-use simulation and cannot execute on quantum hardware. You can disconnect an assistant in the
-portal under Settings → Connected agents.
+to share. A state preparation or analysis uses one run from your shared allowance, even if you
+cancel it. Disconnect an assistant in the portal under Settings → Connected agents.
+
+## Real IBM hardware
+
+Ask “Compare my IBM processors and propose the two circuits for this gradient, 256 shots
+each.” Your assistant picks a processor. Refresh machines in Credentials for recent data.
+Open the private Q-Alchemy link within 15 minutes. Check the requesting app, processor
+and circuits, choose your own or an assigned IBM token, and check compiled depths.
+You can approve or decline the complete set. Never paste a token into chat.
+
+Each distinct shot count needs one IBM job. The proposal and depth check use no runs. Approval spends one run per circuit and can
+use IBM RU or incur charges even if the job times out or is cancelled. Only the requesting
+connection can retrieve the results through the connector. A later iteration requires
+fresh approval.
 
 [Documentation](https://q-alchemy.com/docs/) · [Support](https://q-alchemy.com/contact) ·
 [Privacy](https://q-alchemy.com/privacy) · [Terms](https://q-alchemy.com/terms)
